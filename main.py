@@ -2,7 +2,7 @@ import datetime
 import yt_dlp
 import os
 
-type_download = input("Download video or music? (1 - Video, 2 - Music):")
+type_download = input("Download video or music?")
 date = str(datetime.datetime.now().date()) + "_" + str(datetime.datetime.now().strftime("%H-%M"))
 print(date)
 URLS = list(map(str, input("Enter download link(s):").split()))
